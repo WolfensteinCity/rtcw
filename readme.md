@@ -1,4 +1,4 @@
-<p align="center">
+<p align="left">
   <a href="https://rtcw-city.de/"><img src="https://rtcw-city.de/styles/Graphit/theme/images/site_logo.png" alt="Wolfenstein ciTy" width="400"></a>
 </p>
 
