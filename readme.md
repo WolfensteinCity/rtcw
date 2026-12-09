@@ -10,6 +10,8 @@
 
 ## Direkt zu den Downloads
 
+[**Sortierte Download-Übersicht mit ciTy-Links**](downloads.md)
+
 | Bereich | Was du dort findest |
 | :--- | :--- |
 | **[RtCW](https://github.com/WolfensteinCity/rtcw/releases/tag/RtCW)** | Maps, Mods und weitere Dateien für Return to Castle Wolfenstein |
