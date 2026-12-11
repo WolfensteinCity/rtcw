@@ -29,3 +29,12 @@
 Melde einen kaputten Link oder schlag eine Datei im [ciTy-Forum](https://rtcw-city.de/city-downloadarchiv-alte-maps-und-mods-wieder-verfugbar-t9689-p92297) vor. Name, Version und der Link zum ciTy-Eintrag helfen beim Abgleich.
 
 Danke an alle Mapper, Modder und Communitys, die diese Dateien über die Jahre erstellt und erhalten haben. Für die Dateien gelten die jeweiligen Hinweise der Urheber, soweit sie dem Download beiliegen.
+
+
+## Rechte und Datenschutz
+
+Wolfenstein ciTy betreibt dieses Downloadarchiv. Die Dateien stammen von den jeweiligen Autorinnen und Autoren. Maßgeblich sind die Lizenzen und Weitergabebedingungen für das jeweilige Paket; der Download räumt keine darüber hinausgehenden Rechte ein.
+
+Wenn du eine mögliche Rechtsverletzung oder unbeabsichtigt veröffentlichte personenbezogene Daten bemerkst, melde dich bitte über „Kontakt“ auf der [ciTy-Website](https://rtcw-city.de/). Nenne den Dateinamen oder die Download-URL und beschreibe den Hinweis kurz. Bitte poste keine personenbezogenen Daten in öffentlichen GitHub-Issues. Wir prüfen Hinweise und entfernen betroffene Dateien bei Bedarf.
+
+Informationen zur Verarbeitung durch die Plattform findest du in der [Datenschutzerklärung von GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
